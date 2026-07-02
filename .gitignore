@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Outputs
+outputs/checkpoints/*.pth
+outputs/predictions/*.png
+
+# Dataset
+data/raw/
+data/processed/
+data/cache/
+data/patches/
+
+# Logs
+*.log

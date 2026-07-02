@@ -1,0 +1,4 @@
+preprocessing:
+  resample_spacing: [1.0, 1.0, 1.0]
+  crop_size: [128, 128, 128]
+  patch_size: [64, 64, 64]

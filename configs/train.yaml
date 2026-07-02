@@ -1,0 +1,6 @@
+project_name: pengwin2026
+seed: 42
+batch_size: 4
+num_workers: 4
+learning_rate: 0.0001
+max_epochs: 100
